@@ -10,8 +10,9 @@ async function buscarNoticias() {
 
   const dados = await resposta.json();
 
-  for (const noticia of dados.hits.slice(0, 5)) {
+  for (const noticia of dados.hits.slice(0, 10)) {
     console.log(noticia.title);
+    console.log("Autor:", noticia.author);
     console.log(noticia.url ?? "(sem link)");
     console.log("---");
   }
